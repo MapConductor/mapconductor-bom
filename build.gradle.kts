@@ -41,6 +41,8 @@ val moduleInfo = mapOf(
     "icons" to getModuleVersion(":android-icons"),
     "kml" to getModuleVersion(":android-kml"),
     "marker-clustering" to getModuleVersion(":android-marker-clustering"),
+    "pmtiles" to getModuleVersion(":android-pmtiles"),
+    "vectorstyle" to getModuleVersion(":android-vectorstyle"),
 )
 
 // Function to get version from a module's gradle.properties or fallback to root version
